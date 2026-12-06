@@ -1,0 +1,2 @@
+# Stage 03 validation
+Run `python -m unittest discover -s tests -v`. Native state logic is compiled with warnings as errors and six assertions. Structure tests are retained. ESP-IDF target build, FreeRTOS scheduling, concurrency and hardware behavior remain unverified. Supervisor period is 1000 ms, priority 3, stack 3072 bytes; these are provisional design choices. Missing drivers are marked degraded, not healthy. No watchdog or peripheral drivers yet.

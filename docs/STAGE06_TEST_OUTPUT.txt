@@ -1,0 +1,12 @@
+test_native_adc_conversion (test_adc_math.ADCMathTests.test_native_adc_conversion) ... ok
+test_native_compensation (test_bme280.BmeTests.test_native_compensation) ... ok
+test_native_frame_validation (test_can_frame.CanFrameTests.test_native_frame_validation) ... ok
+test_config (test_structure.StructureTests.test_config) ... ok
+test_required_files (test_structure.StructureTests.test_required_files) ... ok
+test_reserved_components (test_structure.StructureTests.test_reserved_components) ... ok
+test_native_state_logic (test_system_state.StateTests.test_native_state_logic) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.221s
+
+OK

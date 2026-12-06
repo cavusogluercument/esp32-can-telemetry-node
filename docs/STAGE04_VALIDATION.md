@@ -1,0 +1,2 @@
+# Stage 04 validation
+Host tests cover frame ID/DLC boundaries and previous system-state and structure checks. ESP-IDF target compilation, bus-off recovery, ACK, physical timing and electrical validation remain pending. Service polling interval 20 ms, RX queue 16, TX queue 8 are provisional. No telemetry producer or confirmed-TX application counter is implemented. Test on an isolated, correctly terminated bench CAN bus with a second active node before deployment.

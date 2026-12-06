@@ -1,0 +1,2 @@
+# Stage 08 validation
+Native codec tests cover six vectors, including negative temperature, invalid NaN, ADC limits, heartbeat byte order and diagnostic sentinels. Regression tests passed. DBC syntax has not been validated with an external parser. ESP-IDF target build and hardware tests remain pending. Diagnostic counters not available from the current driver are explicitly marked unavailable; Stage 09 must implement them.

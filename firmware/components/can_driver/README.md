@@ -1,0 +1,2 @@
+# CAN driver
+Legacy ESP-IDF 5.4 TWAI API, normal mode, 500 kbit/s, standard data frames. Single service task polls status and initiates recovery; after recovery the stopped controller is restarted. Native status exposes error and failed-transmission counters. Queue acceptance is not a confirmed transmission. RX frames are drained and discarded until the consumer is implemented. No periodic telemetry is sent at this stage. A second active CAN node is required for ACK during bench transmission tests.

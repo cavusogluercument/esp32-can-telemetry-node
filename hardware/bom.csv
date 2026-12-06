@@ -1,0 +1,28 @@
+reference,value,package_or_role
+U1,ESP32-WROOM-32E,Module
+U2,SN65HVD230,SOIC-8
+U3,BME280,LGA-8
+J1,Regulated 3.3 V input,2-pin
+J2,CANH CANL GND,3-pin
+J3,0–12 V sense input,2-pin
+J4,3.3 V UART programming,6-pin
+R1,10k,EN pull-up
+R2,10k,BOOT pull-up
+R3,4.7k,SDA pull-up
+R4,4.7k,SCL pull-up
+R5,47k 1%,ADC upper
+R6,10k 1%,ADC lower
+R7,120 ohm,CAN termination
+JP1,Termination enable,2-pin jumper
+C1,10uF,Supply bulk
+C2,100nF,CAN bypass
+C3,100nF,BME VDD bypass
+C4,100nF,BME VDDIO bypass
+C5,100nF,ADC filter
+C6,1uF,EN delay
+C7,100nF,Module bypass
+SW1,Momentary,Reset
+SW2,Momentary,Boot
+D1,PESD2CAN or equivalent,CAN TVS candidate
+F1,Resettable fuse candidate,Supply protection
+D2,Low leakage Schottky pair candidate,ADC clamps
