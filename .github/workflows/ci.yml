@@ -14,16 +14,17 @@ jobs:
       matrix:
         python: ['3.9', '3.12']
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
       - name: Run native and Python tests
         shell: bash
         run: |
+          set -euo pipefail
           gcc --version
           python -m unittest discover -s tests -v 2>&1 | tee host-tests.log
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: host-tests-${{ matrix.python }}
@@ -32,17 +33,18 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Build ESP32 firmware in ESP-IDF container
         shell: bash
         run: |
+          set -euo pipefail
           docker run --rm -v "$PWD:/project" -w /project/firmware espressif/idf:v5.4.2 bash -c 'idf.py set-target esp32 && idf.py build' 2>&1 | tee firmware-build.log
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         if: always()
         with:
           name: firmware-build-log
           path: firmware-build.log
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: esp32-firmware
           path: |

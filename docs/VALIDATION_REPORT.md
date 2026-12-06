@@ -13,8 +13,29 @@ User-supplied terminal logs show ESP-IDF 5.4.2 target compilation, project versi
 
 ## Packaging
 
-The candidate incorporates the three locally applied firmware fixes (TWAI dependency, BME280 conditional formatting, explicit project version). Original repository license text is preserved verbatim; review its abbreviated wording before publication. No generated firmware binaries or raw terminal logs are included. Rebuild the packaged source before publication.
+The candidate incorporates the three locally applied firmware fixes (TWAI dependency, BME280 conditional formatting, explicit project version). The complete MIT license is included, preserving the original copyright holder and year. No generated firmware binaries or raw terminal logs are included. Rebuild the packaged source before publication.
+
+## Remote CI evidence
+
+- Source commit: `1bd76f0`.
+- Workflow: Continuous Integration #1.
+- Branch: `feature/v2-release`.
+- Overall result: SUCCESS.
+- Total workflow duration: 2 minutes 29 seconds.
+- Python 3.9: 45/45 tests passed in 2.725 seconds.
+- Python 3.12: 45/45 tests passed in 1.071 seconds.
+- Total test executions: 90/90 passed.
+- ESP-IDF 5.4.2: 1014/1014 build steps completed.
+- Target: ESP32.
+- Firmware version: 2.0.0-rc.1.
+- Application binary: 223120 bytes.
+- Application partition: 1048576 bytes.
+- Four CI artifact archives passed ZIP integrity checks.
+- Application binary SHA-256:
+  `23b8f18ae3a522d8afa61b3b20dc55f0d087b2e98524c0198b2c7a0e8bd3cbd4`.
+- Firmware metadata and SHA-256 were independently inspected from the supplied CI artifact.
+- Bit-for-bit reproducible builds and physical hardware operation have not been established.
 
 ## Outstanding
 
-Remote CI, physical hardware, HIL, runtime memory/timing, live CAN integration and native KiCad ERC/DRC. Not fabrication-ready or automotive-qualified.
+Physical hardware, HIL, runtime memory/timing, live CAN integration and native KiCad ERC/DRC. Not fabrication-ready or automotive-qualified.

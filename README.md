@@ -6,7 +6,7 @@
 
 A modular embedded telemetry prototype combining ESP32 firmware, Classical CAN communication and a hardware-free Python telemetry pipeline.
 
-**Development status:** Host- and target-build-tested release candidate. Both remote CI and physical hardware validation are pending. Not automotive-qualified.
+**Development status:** Host- and target-build-tested release candidate. GitHub remote CI passed on Python 3.9 and 3.12, including an ESP-IDF 5.4.2 firmware build. Physical hardware validation is pending. Not automotive-qualified.
 
 ## Architecture
 
@@ -71,7 +71,7 @@ See the [protocol specification](protocol/CAN_PROTOCOL.md) and [DBC](protocol/te
 
 ## Verification and limitations
 
-The host suite checks portable C algorithms, Python tools and cross-language frame encoding. CI is configured for Python 3.9/3.12 and ESP-IDF 5.4.2, but remote execution is pending. A local ESP-IDF target build, independent DBC round-trip test and browser CSV session were validated. No physical CAN, target timing or native KiCad ERC/DRC is claimed. CLI, CSV and browser sessions track simulated bus-off transitions; the stateless API accepts an explicit count.
+The host suite checks portable C algorithms, Python tools and cross-language frame encoding. GitHub Actions completed successfully: 45/45 tests on each of Python 3.9 and 3.12, plus a successful ESP-IDF 5.4.2 firmware build. A local ESP-IDF target build, independent DBC round-trip test and browser CSV session were validated. No physical CAN, target timing or native KiCad ERC/DRC is claimed. CLI, CSV and browser sessions track simulated bus-off transitions; the stateless API accepts an explicit count.
 
 ## Documentation
 
