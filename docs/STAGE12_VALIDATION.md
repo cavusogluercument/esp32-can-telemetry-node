@@ -1,0 +1,2 @@
+# Stage 12 validation
+Local HTTP dashboard uses the existing simulator and decoder. Run `python -m software.dashboard` and open http://127.0.0.1:8765. Select a fault scenario, pause/resume or reset. Charts retain 60 cycles. No third-party dependencies. Server binds to loopback only. No physical CAN connection or CSV persistence. Diagnostic counters remain simulator placeholders. Browser rendering and ESP-IDF hardware build are not validated. HTTP endpoints and snapshot behavior are covered by automated tests.

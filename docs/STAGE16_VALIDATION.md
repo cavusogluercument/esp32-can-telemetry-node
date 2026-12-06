@@ -1,0 +1,3 @@
+# Stage 16 — Integration validation
+
+Run `python -m unittest discover -s tests -v` from the repository root with Python and a POSIX C compiler. The integration suite checks 4,800 byte-for-byte C encoder comparisons, 25 scenario/cycle combinations, 40 CSV rows, and a CLI pipeline with bus-off recovery. The CLI maintains a bus-off event counter; the stateless dashboard snapshot and CSV generator do not maintain that history. The test explicitly distinguishes these semantics. No firmware target build, browser automation, DBC parser, physical CAN, ERC or DRC validation is implied. The shared-library test uses Linux/POSIX compiler flags; Windows users can run it under WSL.

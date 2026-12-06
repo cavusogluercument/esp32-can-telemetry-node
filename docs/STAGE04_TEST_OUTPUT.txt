@@ -1,0 +1,10 @@
+test_native_frame_validation (test_can_frame.CanFrameTests.test_native_frame_validation) ... ok
+test_config (test_structure.StructureTests.test_config) ... ok
+test_required_files (test_structure.StructureTests.test_required_files) ... ok
+test_reserved_components (test_structure.StructureTests.test_reserved_components) ... ok
+test_native_state_logic (test_system_state.StateTests.test_native_state_logic) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.113s
+
+OK

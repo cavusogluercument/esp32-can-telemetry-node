@@ -1,0 +1,2 @@
+# Stage 09 validation
+Host tests cover observed bus-off transitions, saturation and existing codec behavior. Driver counters are protected by a spinlock. Existing sensor fault and recovery paths are retained. Exact confirmed TX is unavailable because TWAI alert bits may coalesce. No task watchdog added; target timing and watchdog policy require target validation. Startup CAN installation retry is not implemented. ESP-IDF build, physical CAN, concurrency and recovery timing are unverified. See STAGE09_TEST_OUTPUT.txt.

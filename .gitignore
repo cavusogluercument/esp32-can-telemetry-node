@@ -1,6 +1,33 @@
+# ESP-IDF generated files
 build/
 sdkconfig
 sdkconfig.old
-.vscode/
-.idea/
+managed_components/
+
+# Python generated files
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local IDE configuration
+.idea/
+
+# Generated firmware artifacts
+*.bin
+*.elf
+*.map
+
+# Local telemetry exports
+/telemetry-session*.csv
+/telemetry_test*.csv
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db

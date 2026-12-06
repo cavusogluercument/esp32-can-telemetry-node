@@ -1,0 +1,41 @@
+test_native_adc_conversion (test_adc_math.ADCMathTests.test_native_adc_conversion) ... ok
+test_native_compensation (test_bme280.BmeTests.test_native_compensation) ... ok
+test_native_codec (test_can_codec.CodecTests.test_native_codec) ... ok
+test_native_frame_validation (test_can_frame.CanFrameTests.test_native_frame_validation) ... ok
+test_bus_off (test_dashboard.DashboardTests.test_bus_off) ... ok
+test_faults (test_dashboard.DashboardTests.test_faults) ... ok
+test_http (test_dashboard.DashboardTests.test_http) ... 127.0.0.1 - - [06/Dec/2026 00:34:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:34:49] "GET /api/sample?cycle=2&scenario=bus_off HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:34:49] "GET /api/sample?cycle=-1 HTTP/1.1" 400 -
+ok
+test_normal (test_dashboard.DashboardTests.test_normal) ... ok
+test_bus_off (test_data_logger.LoggerTests.test_bus_off) ... ok
+test_csv (test_data_logger.LoggerTests.test_csv) ... ok
+test_invalid (test_data_logger.LoggerTests.test_invalid) ... ok
+test_normal (test_data_logger.LoggerTests.test_normal) ... ok
+test_sensor_fault (test_data_logger.LoggerTests.test_sensor_fault) ... ok
+test_analog (test_decoder.DecoderTests.test_analog) ... ok
+test_diagnostics (test_decoder.DecoderTests.test_diagnostics) ... ok
+test_environment (test_decoder.DecoderTests.test_environment) ... ok
+test_heartbeat (test_decoder.DecoderTests.test_heartbeat) ... ok
+test_invalid (test_decoder.DecoderTests.test_invalid) ... ok
+test_reject (test_decoder.DecoderTests.test_reject) ... ok
+test_native_diagnostics (test_diag_counts.DiagnosticsTests.test_native_diagnostics) ... ok
+test_adc_margin (test_hardware_design.HardwareDesign.test_adc_margin) ... ok
+test_connectivity (test_hardware_design.HardwareDesign.test_connectivity) ... ok
+test_body_overlap (test_pcb_placement.PCBPlacementTests.test_body_overlap) ... ok
+test_coverage_and_bounds (test_pcb_placement.PCBPlacementTests.test_coverage_and_bounds) ... ok
+test_native_freshness (test_sample_fresh.FreshnessTests.test_native_freshness) ... ok
+test_busoff_recovery (test_simulator.SimulatorTests.test_busoff_recovery) ... ok
+test_determinism (test_simulator.SimulatorTests.test_determinism) ... ok
+test_faults (test_simulator.SimulatorTests.test_faults) ... ok
+test_normal (test_simulator.SimulatorTests.test_normal) ... ok
+test_config (test_structure.StructureTests.test_config) ... ok
+test_required_files (test_structure.StructureTests.test_required_files) ... ok
+test_reserved_components (test_structure.StructureTests.test_reserved_components) ... ok
+test_native_state_logic (test_system_state.StateTests.test_native_state_logic) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.721s
+
+OK

@@ -1,0 +1,2 @@
+# Stage 05 validation
+Host tests cover compensation reference temperature and pressure, humidity bounds, invalid raw values, zero pressure calibration and signed humidity coefficient parsing. Humidity accuracy, I2C transactions, ESP-IDF target build and physical sensor operation are not verified. Forced mode and 100 kHz are design choices. Sensor task retries after errors; CAN payload integration is deferred.
